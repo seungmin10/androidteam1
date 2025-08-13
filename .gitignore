@@ -1,0 +1,7 @@
+# .gitignore 예시
+*.iml
+.gradle/
+build/
+.idea/
+local.properties
+.DS_Store
